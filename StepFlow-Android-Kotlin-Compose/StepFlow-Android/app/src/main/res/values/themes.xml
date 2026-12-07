@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.StepFlow" parent="android:Theme.Material.NoActionBar" />
+</resources>
